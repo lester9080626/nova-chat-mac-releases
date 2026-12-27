@@ -4,6 +4,22 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.9.6] — Screen Vision Upgrades, Quiet Capture & Kokoro AI Voices
+
+### Added
+
+- **Screen Vision upgrades.** Added **Snip Screen Region…**, **Pin Current Screen**, image attachments/paste (up to 3 images), optional local Apple Vision OCR, **Privacy Guard** (pauses capture for password managers and private windows), fullscreen media pause in Live Watch, custom Live Watch focus goals, API cooldown/hourly caps, and custom local vision projector (`mmproj`) selection with compatibility checks.
+- **Capture method setting in Settings → Vision.** Added **Quiet capture (Recommended)** (uses macOS's built-in screenshot tool so *"Nova Chat is capturing your screen"* stays out of the menu bar) and **Fast direct capture** (direct in-memory CoreGraphics capture) radio buttons.
+- **Kokoro AI neural voices (Read Replies Aloud).** Added optional 100% offline **Kokoro-82M** voices (53 voices across 9 languages) in **Settings → Voice** with on-demand download/resume/delete, language filtering, **▶ Test voice** preview, multi-sentence streaming playback, instant stop, Mac-audio echo protection, and open-source acknowledgements in **Settings → About**.
+
+## [1.9.5] — Reliability, Layout & Play Mode Fixes
+
+### Fixed
+
+- **Product Tour & Modal Guards.** Prevented pending layout refreshes from resurfacing tour overlays over open modal dialogs, restored minimized secondary windows when spotlighted, and cleaned up Speech Coach Stats windows opened from the tour.
+- **Layout & Text Wrapping.** Fixed title/pill clipping on Mode Picker, long level titles on Time Capsule, shortcut hints and timer resets on Quiz Blitz, countdown labels on Brain Dump, check-in text and hourly bar scrolling on Energy Map, and boss step wrapping on Boss Arena.
+- **Play Modes & Startup Reliability.** Fixed Boss Arena contract checks, Loot Reveal banner visibility, atomic multi-day Streak Freeze rollover, Roulette "Spin Again" / 5-minute ambush double-XP accounting, Brain Dump Markdown parsing, Quiz Blitz numeric JSON answers, macOS Splash Cmd+Q shutdown handling, and Settings → About Finder error reporting.
+
 ## [1.9.4] — About Settings Page & VLT Ownership
 
 ### Added
