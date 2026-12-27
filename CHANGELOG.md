@@ -4,6 +4,15 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.9.9] — Smarter Vision, Solve-First Snap & Explain & Chain Model Vision Routing
+
+### Changed
+
+- **Restructured Snap & Explain (solve-first).** Pressing **Snap & Explain** (`Control + Option + E`) now treats the screenshot itself as the primary prompt: Nova Chat inspects the screen, directly solves or answers any visible question, problem, coding task, or error (including in **Conversation** mode with concise talking points), and identifies/explains what is shown when there is nothing to solve—while obeying all active **Settings → Instructions** (and any custom Snap & Explain prompt).
+- **Direct user-prompt answers with Screen Vision.** Separated normal vision prompts from Snap & Explain guidance, reordered multimodal payloads so screenshots and OCR precede your question, and added OCR-first context-budget trimming so the AI directly answers your exact prompt instead of defaulting to narrating the screen.
+- **Chain Model vision routing with automatic fallback.** Screenshots from **Live (On-Ask)**, `/see`, pasted/dropped images, pinned screens, region snips, and **Snap & Explain** are now routed to the first (furthest upstream) configured **Chain Model**, which passes its visual findings down to the base model without duplicating image uploads, with automatic text-only retry and base-model fallback if the chain model does not support images (**Live Watch** stays on the base model, and setups without chain models send all screenshots directly to the base model).
+- **Vision cloud warning & local projector checks.** Extended the one-time Online API vision warning to cover online entry chain models, allowed local-base setups behind an online/external vision chain model to capture without requiring a local `mmproj`, and automatically reloaded local vision if chain models are removed while **See Screen** is on.
+
 ## [1.9.8] — 5-Step Native Installer & First-Launch Add-On Handoff
 
 ### Added
