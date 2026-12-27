@@ -17,7 +17,7 @@ This guide takes you from downloading the `.dmg` disk image to having your first
 
 ## 2. Download & Install Nova Chat
 
-1. Download **`NovaChat-1.9.6-arm64.dmg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
+1. Download **`NovaChat-1.9.7-arm64.dmg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
 2. Double-click the `.dmg` file to mount it.
 3. Drag **Nova Chat** onto the **Applications** folder shortcut inside the window. *(Always run Nova Chat from `/Applications`—not directly from the `.dmg`—so permissions and Run at Startup work cleanly!)*
 4. Open **Nova Chat** from your **Applications** folder.
@@ -81,7 +81,7 @@ macOS protects your privacy by asking permission the first time an app uses shor
 |---|---|
 | **Input Monitoring** | Global shortcuts (`⌃ Control`, `⌥ Option`, `⌘ Command`, etc.) and Dynamic click-dodging while you are in other apps. *Starts working automatically as soon as you toggle it on—no restart needed!* |
 | **Accessibility** | **Quick Ask (`⌃⌥Q`)** (reads highlighted text in other apps safely) and letting global shortcut combos avoid passing keys through to the active app. |
-| **Screen Recording** | **Live Screen Vision (`⌃⌥V`)** and capturing **window titles** in Activity Tracking. *(App names work without it.)* |
+| **Screen Recording** | **Live Screen Vision (`⌃⌥V`)**, **Snap & Explain (`⌃⌥E`)**, and capturing **window titles** in Activity Tracking. *(App names work without it.)* |
 | **Microphone** | Listening to your own voice (Microphone Speech, Brain Dump voice capture, Sparring Ring). |
 | **System Audio Recording Only** *(macOS 14.2+)* | Listening to **Sound playing on this Mac** (Conversation mode, Mac Audio speech, and Record Meeting). |
 

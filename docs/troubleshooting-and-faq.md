@@ -77,6 +77,9 @@ Both features require macOS **Screen Recording** permission:
 ### macOS menu bar shows *"Nova Chat is capturing your screen"*
 Open **Settings → Vision** → **Capture method** and choose **Quiet capture (Recommended)**, then click **Save**. Quiet capture uses macOS's built-in screenshot tool so the menu bar stays clean. (Only **Fast direct capture** triggers macOS's persistent menu bar capture indicator.)
 
+### Snap & Explain says to turn on See Screen first (local model)
+When you run Nova's local AI model and **See Screen** hasn't been turned on yet in the current session, the local `llama-server` starts without the vision projector (`mmproj`) loaded. Click the **👁 Eye** button (or press **`⌃⌥V`**) once to download/enable local vision support—after that, **Snap & Explain (`⌃⌥E`)** works even if you switch See Screen back off. *(If you use a vision-capable Online API, Snap & Explain works immediately once Screen Recording permission is granted.)*
+
 ### Screen Vision says *"Paused for privacy"*
 Nova's **Privacy Guard** is ON by default and automatically pauses screen capture whenever a password manager or credential app (`1Password`, `Bitwarden`, `KeePassXC`, `Keychain Access`, `Passwords`, etc.) or private browsing/sensitive window (`Incognito`, `Private Window`, `.env`, `Password`, `2FA`) is active. Switch away to resume, or customize the lists in **Settings → Vision → Privacy guard**.
 

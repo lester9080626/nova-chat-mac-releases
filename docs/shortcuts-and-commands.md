@@ -18,6 +18,7 @@ Keep this page handy as your quick-reference cheat sheet. Customize any global s
 | **Next Reply** | **`⇧↓`** (`Shift + Down`) | All modes *(when chat is visible & has newer replies)* | Steps forward to the next reply in the current chat |
 | **Microphone (Listen On/Off)** | **`⌘ Command`** *(tap alone)* | Speech-enabled modes *(when Input ≠ Typing)* | Starts or stops Whisper listening (Mac audio or microphone) |
 | **See Screen (Live Vision)** | **`⌃⌥V`** (`Control + Option + V`) | Vision-enabled modes | Toggles Live Screen Vision between Off and Live (On-Ask) |
+| **Snap & Explain** | **`⌃⌥E`** (`Control + Option + E`) | Vision-enabled modes *(works even when See Screen is Off)* | Captures your screen (instantly or via drag-to-snip) and immediately asks Nova to explain it without changing your See Screen mode or clearing your typed draft |
 | **Focus Buddy (Start/Stop)** | **`⌃⌥F`** (`Control + Option + F`) | Focus-enabled modes | Starts or stops a timed Focus Buddy session |
 | **Quick Ask** | **`⌃⌥Q`** (`Control + Option + Q`) | Quick Ask-enabled modes *(while in another app; needs Accessibility)* | Sends highlighted text to Nova with your default preset (preserves your clipboard) |
 | **Stop Speaking** | **`⌃⌥S`** (`Control + Option + S`) | Read Aloud-enabled modes *(only active while Nova is speaking)* | Immediately stops Read Replies Aloud |

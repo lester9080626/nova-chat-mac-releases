@@ -27,7 +27,7 @@ While the other 10 modes curate your menu bar and Settings to fit one specific w
    - Uncheck any Play tools you don't use to keep your menu bar crisp and uncluttered!
    - Opt into **Commitment Contracts** or **Nova Cameos** (`1–5/day`) whenever you like.
 4. **Tune your Core tools:**
-   - **Settings → Vision:** Set Live Screen Vision (`Off`, `On-Ask`, or `Live Watch`), choose Capture area & Capture method (**Quiet capture** vs. **Fast direct capture**), enable Apple Vision OCR or **Privacy Guard**, or toggle anytime with **`⌃⌥V`**.
+   - **Settings → Vision:** Set Live Screen Vision (`Off`, `On-Ask`, or `Live Watch`), configure one-press **Snap & Explain (`⌃⌥E`)** capture behavior and default prompt, choose Capture area & Capture method (**Quiet capture** vs. **Fast direct capture**), enable Apple Vision OCR or **Privacy Guard**, or toggle anytime with **`⌃⌥V`**.
    - **Settings → Voice:** Pick a macOS **System voice** or install optional offline **Kokoro AI (Local Neural)** voices (53 voices across 9 languages), preview with **▶ Test voice**, and set speed for Read Replies Aloud (`⌃⌥S` to stop).
    - **Settings → Files & Chain:** Upload reference files, set **Source budget** (`12,000–48,000 chars`), configure per-model file access, and optionally chain up to **6 extra models** in **Settings → Chain**.
    - **Settings → Activity & Focus:** Opt into local Activity Tracking, tune Focus Buddy nudges, and set your Morning Brief time.
