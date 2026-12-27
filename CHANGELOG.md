@@ -4,6 +4,18 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.9.8] — 5-Step Native Installer & First-Launch Add-On Handoff
+
+### Added
+
+- **5-step native macOS `.pkg` installer.** Added a non-relocatable multi-package `.pkg` installer (`NovaChat-1.9.8-arm64.pkg`) with **Welcome**, plain-language **EULA & Privacy Summary**, **Install Location / Scope** (Current User or All Users), **Customize** optional add-ons, and **Summary** steps.
+- **Opt-in first-launch add-on handoff.** Optional add-ons (**Local AI Engine — llama.cpp**, **Default Local AI Model — Gemma 4 E4B**, **Kokoro-82M Neural Voice Pack**, and **Whisper Speech-to-Text Model**) start unchecked by default and hand off cleanly to the first-launch setup window with pause/resume support, while **Launch Nova Chat when I sign in** applies only to fresh installs so upgrades preserve your existing **Settings → System** choice.
+
+### Changed
+
+- **Native `.pkg` in-app updater preference.** `UpdateChecker` and **Settings → Update** now prefer the native `-arm64.pkg` installer (opening macOS Installer directly) and fall back to `-arm64.dmg`, while releases continue publishing `-arm64.dmg` as a bridge for `<= v1.9.7` installs.
+- **Minimal-install startup behavior.** Launching after a minimal install without optional add-ons no longer nags with the default local model setup popup on every start; you can configure a local model or online API anytime in **Settings → AI Model**.
+
 ## [1.9.7] — Snap & Explain
 
 ### Added
