@@ -4,6 +4,14 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.9.7] — Snap & Explain
+
+### Added
+
+- **Snap & Explain (`Control + Option + E`).** Press one global shortcut (or choose **See Screen → Snap & Explain** from the menu bar) from any app to capture your screen and immediately ask Nova Chat to explain it—even while **See Screen** is turned off—without clearing unfinished text in your input box.
+- **Capture behavior & mode-aware prompts.** Added a **Snap & Explain** section in **Settings → Vision** to pick **Instant capture (Recommended)** or **Drag to snip region first**, customize the **Default prompt** (or leave it blank to use mode-tailored prompts across Study & Screen, Conversation, The Sparring Ring, Brain Arcade, Flow Radar, Meetings & Voice, Focus & Habits, Boss Arena, and Companion Lounge), and configure the shortcut in **Settings → Shortcut**.
+- **Focus preservation & Privacy Guard.** When **Click-Through** is enabled, Snap & Explain reveals the chat window and returns from region snipping without stealing focus from your active app, and automatically respects **Privacy Guard** and **Hide from Screen Sharing**.
+
 ## [1.9.6] — Screen Vision Upgrades, Quiet Capture & Kokoro AI Voices
 
 ### Added
