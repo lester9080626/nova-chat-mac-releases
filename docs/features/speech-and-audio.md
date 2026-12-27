@@ -1,6 +1,6 @@
 # Speech Input, Live Captions & Read Replies Aloud (macOS)
 
-Nova Chat's entire voice pipeline runs **100% locally on your Mac**—powered by **Whisper** + **Silero VAD** (accelerated with Apple Metal) and macOS's built-in offline voices (`/usr/bin/say`). Nothing spoken ever leaves your Mac for transcription.
+Nova Chat's entire voice pipeline runs **100% locally on your Mac**—powered by **Whisper** + **Silero VAD** (accelerated with Apple Metal), macOS's built-in offline voices (`/usr/bin/say`), and optional **Kokoro-82M local neural AI voices**. Nothing spoken ever leaves your Mac for transcription or voice synthesis.
 
 ---
 
@@ -42,7 +42,7 @@ Inside **Settings → Input** (and **Settings → Other**):
   - **Large — most accurate (~575 MB, `large-v3-turbo`)** *(macOS default!)*: Highest accuracy, running smoothly on Apple Silicon via Metal.
 - **Responsiveness (Smart Turn-Taking):**
   - **Immediate:** Sends right away on every pause (`0 ms` hold).
-  - **Balanced *(Recommended & default)*:** Merges mid-sentence pauses (~1.25 s) automatically, skips filler noise, and cancels/merges cleanly if you continue speaking right as Nova starts replying.
+  - **Balanced** *(Recommended & default)*: Merges mid-sentence pauses (~1.25 s) automatically, skips filler noise, and cancels/merges cleanly if you continue speaking right as Nova starts replying.
   - **Patient:** Waits longer (~2.2 s) during thoughtful, slower speech.
 - **Custom words (up to 300 chars):** Comma-separated names, acronyms, or technical terms (`VLT, NovaChat, SwiftUI, Shyla`) so Whisper spells them accurately.
 - **GPU vs. CPU Acceleration (**Settings → Other → Speech processing**):** Defaults to **GPU** (Apple Metal on Apple Silicon, automatic CPU fallback).
@@ -61,13 +61,19 @@ Available in **Meetings & Voice**, **The Sparring Ring**, and **All Features**.
 
 ---
 
-## 5. Read Replies Aloud (Offline macOS Voices)
+## 5. Read Replies Aloud (System Voices & Kokoro AI Neural Voices)
 
 Available in **Meetings & Voice**, **The Sparring Ring**, **Brain Arcade**, **Companion Lounge**, and **All Features**.
 
 - **Quick toggle:** Menu bar → **Read replies aloud**.
-- **Customize:** Open **Settings → Voice** → toggle **On/Off**, pick **System default** or any voice installed on your Mac (`/usr/bin/say`), and adjust **Speed** (`-2` Very slow to `+2` Very fast, default `0` Normal).
-- **Natural speech cleanup & echo protection:** Automatically strips Markdown symbols and LaTeX math before speaking, and includes a built-in Mac-audio echo guard so Nova doesn't transcribe its own voice.
+- **Choose your voice engine in Settings → Voice:** Toggle **Read replies aloud** `On`/`Off` and choose between two 100% offline engines:
+  1. **System voice** *(Default)*: Uses your Mac's built-in offline voices (`/usr/bin/say`). Works out of the box with zero extra download—pick `System default` or any installed macOS voice.
+  2. **Kokoro AI (Local Neural)** *(Optional)*: Powered locally by **Kokoro-82M** (via `sherpa-onnx` and native CoreAudio playback), offering **53 natural-sounding neural voices across 9 languages** (*English (US), English (UK), Japanese, Mandarin Chinese, Spanish, French, Hindi, Italian, Portuguese*; default voice **`Heart — Warm (US Female)`**).
+     - **On-demand install (~135 MB):** Click **Install Kokoro** to download the quantized `int8` voice model into `~/Library/Application Support/NovaChat/tts/kokoro`. Supports **Cancel** / **Resume download** if interrupted, and **Delete model** anytime to reclaim space. *(Until installed, Read Replies Aloud falls back to your Mac's built-in voice.)*
+     - **Language filter & voice picker:** Filter voices by **Language** (`All languages` or any of the 9 languages) and pick your preferred **Kokoro voice**.
+- **Live preview (`▶ Test voice`):** Click **▶ Test voice** inside **Settings → Voice** to hear a sample in that voice (and matching language for Kokoro); click **■ Stop** anytime to cut the preview short.
+- **Adjust speed:** Slide **Speed** from **`-2` (Very slow)** to **`+2` (Very fast)** (default **`0` Normal**; maps smoothly to `0.80×` – `1.30×` on Kokoro), then click **Save**.
+- **Natural cleanup, multi-sentence streaming & echo protection:** Automatically strips Markdown symbols, URLs, and LaTeX math before speaking, splits long replies into sentences so Kokoro starts speaking quickly, and includes a built-in Mac-audio echo guard so Nova doesn't transcribe its own voice.
 - **Stop speaking anytime:** Press **`⌃⌥S`** from any app, click **Stop speaking** in the menu bar, or send a new message.
 
 ---

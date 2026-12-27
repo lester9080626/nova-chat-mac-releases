@@ -10,14 +10,14 @@ This guide takes you from downloading the `.dmg` disk image to having your first
 |---|---|
 | **Mac Hardware** | **Apple Silicon Mac** (M1, M2, M3, M4 or newer — `arm64`). Apple Silicon automatically accelerates both the local AI and Whisper speech recognition with **Apple Metal**. |
 | **macOS Version** | **macOS 14.0 Sonoma or newer** (including **macOS 15 Sequoia**). <br>*(Important: Listening to **Sound playing on this Mac**—for calls, videos, or Meeting Notes—requires **macOS 14.2 or later**. Microphone listening works on any macOS 14.0+.)* |
-| **Disk Space** | **~5 GB** for the default local AI model (plus **~575 MB** for the default Large Whisper model, or ~190 MB for Small, and **~945 MB** if you turn on local Screen Vision). With an **Online API**, Nova Chat needs less than 200 MB. |
+| **Disk Space** | **~5 GB** for the default local AI model (plus **~575 MB** for the default Large Whisper model, or ~190 MB for Small, **~945 MB** if you turn on local Screen Vision, and **~135 MB** if you install optional Kokoro AI neural voices). With an **Online API**, Nova Chat needs less than 200 MB. |
 | **Internet** | Needed only for downloading Nova Chat, first-time local model downloads, updates, or if you choose an Online API. Once set up locally, Nova Chat works **100% offline**. |
 
 ---
 
 ## 2. Download & Install Nova Chat
 
-1. Download **`NovaChat-1.9.4-arm64.dmg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
+1. Download **`NovaChat-1.9.6-arm64.dmg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
 2. Double-click the `.dmg` file to mount it.
 3. Drag **Nova Chat** onto the **Applications** folder shortcut inside the window. *(Always run Nova Chat from `/Applications`—not directly from the `.dmg`—so permissions and Run at Startup work cleanly!)*
 4. Open **Nova Chat** from your **Applications** folder.

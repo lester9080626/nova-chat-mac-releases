@@ -74,12 +74,25 @@ Both features require macOS **Screen Recording** permission:
 2. Toggle **Nova Chat** ON (macOS may ask to quit and reopen Nova Chat).
 *(Note: Activity Tracking still logs app names even without Screen Recording—only document/tab window titles need it.)*
 
+### macOS menu bar shows *"Nova Chat is capturing your screen"*
+Open **Settings → Vision** → **Capture method** and choose **Quiet capture (Recommended)**, then click **Save**. Quiet capture uses macOS's built-in screenshot tool so the menu bar stays clean. (Only **Fast direct capture** triggers macOS's persistent menu bar capture indicator.)
+
+### Screen Vision says *"Paused for privacy"*
+Nova's **Privacy Guard** is ON by default and automatically pauses screen capture whenever a password manager or credential app (`1Password`, `Bitwarden`, `KeePassXC`, `Keychain Access`, `Passwords`, etc.) or private browsing/sensitive window (`Incognito`, `Private Window`, `.env`, `Password`, `2FA`) is active. Switch away to resume, or customize the lists in **Settings → Vision → Privacy guard**.
+
+### Custom local model says no matching vision projector (`mmproj`) was found
+To prevent `llama-server` crashes from mismatched projectors, Nova verifies that your local `mmproj` matches your active `.gguf` model. Open **Settings → Vision** → **Local vision projector (mmproj)** and click **Choose mmproj file...** to select the projector for your model—or switch to an Online vision API.
+
+### Kokoro AI neural voices won't play or preview yet
+- **Kokoro AI (Local Neural)** requires a one-time ~135 MB offline model download. Open **Settings → Voice**, select **Kokoro AI (Local Neural)**, and click **Install Kokoro** (or **Resume download** if an earlier download was paused).
+- Until Kokoro is installed, Read Replies Aloud falls back automatically to your Mac's built-in voice.
+
 ### The microphone button is missing from the chat window!
 - Typing-focused modes (**Everyday Chat**, **Study & Screen**, **Focus & Habits**, **Brain Arcade**) intentionally hide the microphone. Switch to **Conversation**, **Meetings & Voice**, **The Sparring Ring**, or **All Features**.
 - In speech-capable modes, check **Settings → Input** and pick **Speech** or **Speech only** (not **Typing**).
 
 ### Flow Radar timers or Brain Dump shortcut didn't save in Settings → Shortcut
-In v1.9.4, if you edit **Brain Dump shortcut**, **Where Was I? away (min)**, **Energy check-in interval**, or **Golden Window alerts** on the **Shortcut** page, switch briefly to **All Features** or **Companion Lounge** when clicking **Save** so those four fields persist reliably across restarts.
+If you edit **Brain Dump shortcut**, **Where Was I? away (min)**, **Energy check-in interval**, or **Golden Window alerts** on the **Shortcut** page, switch briefly to **All Features** or **Companion Lounge** when clicking **Save** so those four fields persist reliably across restarts.
 
 ---
 

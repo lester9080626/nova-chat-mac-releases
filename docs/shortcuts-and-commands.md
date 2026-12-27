@@ -31,6 +31,7 @@ Keep this page handy as your quick-reference cheat sheet. Customize any global s
 |---|---|
 | **`Return`** | Send your message |
 | **`Shift + Return`** | Insert a new line in the message box |
+| **`⌘V`** | Paste a screenshot or image from your clipboard directly into the message box (up to 3 images in Vision-enabled modes) |
 | **`Esc`** | Stop Nova while generating a reply (or skip the startup splash screen) |
 | **`←` / `→` / `Home` / `End`** | Move keyboard focus across composer toolbar buttons (`👁`, `🎤`, `➤`) when focused on the toolbar |
 | **`⌘Q`** | Quit Nova Chat completely (and stop local `llama-server`) |
@@ -72,6 +73,7 @@ Type these directly into Nova's message box and press **`Return`**:
 
 | Command | Available In Modes | What It Does |
 |---|---|---|
+| **`/see`** or **`/see <message>`** | Conversation, Study & Screen, The Sparring Ring, Brain Arcade, Flow Radar, All Features | Forces Nova to attach a live screen capture on this message—even if *"Only attach screen when prompt asks about it"* is ON (typing `/see` alone asks Nova to describe and help with what's on screen) |
 | **`/quiz`** | Study & Screen, Brain Arcade, All Features | Turns Nova's latest reply in the current chat into editable Quiz Me flashcards |
 | **`/wrapped`** *(or `Nova Wrapped`)* | Focus & Habits, Boss Arena, Flow Radar, Companion Lounge, All Features | Opens your 7-day **Nova Wrapped** card (focus stats, top apps, personality label, Adventurer's Log, Brain Weather) |
 | **`/askday <question>`** | Flow Radar, Companion Lounge, All Features | Searches your private local activity log and past chats to answer questions like `/askday what was I working on yesterday afternoon?` with timestamped citations |

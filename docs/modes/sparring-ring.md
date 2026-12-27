@@ -2,7 +2,7 @@
 
 > **Shelf:** Play & Mastery &nbsp;|&nbsp; **Best For:** Practicing tough conversations out loud (salary negotiations, angry clients, investor Q&A, saying no to your boss), getting real-time pacing & filler-word coaching, and stress-testing big decisions in a 3-round **Devil's Advocate** debate.
 
-**The Sparring Ring** is your private practice gym for high-stakes conversations—speak naturally into your Mac's microphone, hear your opponent push back out loud via macOS voices, watch your live **Speech Coach HUD**, and walk away with a graded **0–100 Scorecard** and sharper phrasing!
+**The Sparring Ring** is your private practice gym for high-stakes conversations—speak naturally into your Mac's microphone, hear your opponent push back out loud via macOS voices or optional offline **Kokoro AI** neural voices, watch your live **Speech Coach HUD**, and walk away with a graded **0–100 Scorecard** and sharper phrasing!
 
 ---
 
@@ -12,7 +12,7 @@
 |---|---|
 | **Sparring Partner** | **Automatic (Managed)** — 6 realistic scenarios + Custom Scenario, 3 difficulty levels, and graded 0–100 scorecards (`S`–`D` rank). |
 | **Speech Coach HUD & Weekly Stats** | **Automatic (Managed)** — Floating click-through pill tracking your WPM, filler words (`um, uh, like...`), and rambling alerts in real time. |
-| **Speech (Microphone) & Read Replies Aloud** | **Automatic (Managed)** — Locked to your **Microphone** with **Read Replies Aloud** ON so you rehearse genuinely out loud—complete with crisp **voice barge-in** (immediately stops `/usr/bin/say` with a 900 ms echo guard)! |
+| **Speech (Microphone) & Read Replies Aloud** | **Automatic (Managed)** — Locked to your **Microphone** with **Read Replies Aloud** ON (macOS or Kokoro AI voices) so you rehearse genuinely out loud—complete with crisp **voice barge-in** (immediately stops speech playback with a 900 ms echo guard)! |
 | **Devil's Advocate** | **Available** — 3-round structured debate against an AI Prosecutor + Neutral Judge to expose blind spots before major decisions. |
 | **Reference Files, Live Captions (with amber filler highlighting!), Screen Vision, Meeting Notes, XP & Loot, Achievements, Model Chaining** | **Available** — Upload your real pitch deck, offer letter, or spec so your opponent challenges your exact facts! |
 

@@ -1,8 +1,8 @@
 # ♫ Meetings & Voice Mode (macOS)
 
-> **Shelf:** Core Workspaces &nbsp;|&nbsp; **Best For:** Hands-free voice chat, automatic 6-section Meeting Notes, floating Live Captions (with optional real-time translation), and hearing Nova's replies read aloud with macOS voices.
+> **Shelf:** Core Workspaces &nbsp;|&nbsp; **Best For:** Hands-free voice chat, automatic 6-section Meeting Notes, floating Live Captions (with optional real-time translation), and hearing Nova's replies read aloud with macOS or offline Kokoro AI neural voices.
 
-**Meetings & Voice** turns Nova Chat into a private, on-device audio suite powered by Metal-accelerated Whisper and macOS's offline `/usr/bin/say` voices.
+**Meetings & Voice** turns Nova Chat into a private, on-device audio suite powered by Metal-accelerated Whisper, macOS's offline `/usr/bin/say` voices, and optional offline **Kokoro AI** neural voices.
 
 ---
 
@@ -13,7 +13,7 @@
 | **Hands-Free Speech (`⌘`)** | **Automatic (Managed)** — Uses **Speech** or **Speech only** (Typing-only is hidden). Switch freely between **Sound playing on this Mac** (macOS 14.2+) and **A microphone**. |
 | **Record Meeting (Auto Meeting Notes)** | **Available** — Transcribes up to **3 hours** of Mac audio in memory (requires **macOS 14.2+** + System Audio Recording permission) and posts structured 6-section minutes in a fresh chat. |
 | **Floating Live Captions (+ Translation)** | **Available** — 3-line click-through subtitle bar floating over all Spaces/full-screen apps, with optional live translation into 11 languages. |
-| **Read Replies Aloud (`⌃⌥S`)** | **Available** — Reads replies out loud offline using macOS voices, adjustable speed, and Mac-audio echo protection. |
+| **Read Replies Aloud (`⌃⌥S`)** | **Available** — Reads replies out loud 100% offline using macOS voices or optional **Kokoro AI** neural voices (53 voices across 9 languages), with live preview, adjustable speed, and Mac-audio echo protection. |
 | **Model Chaining, Dynamic Layout & Screen-Share Hiding** | **Available** — Works seamlessly across Spaces. |
 
 *(Default Persona: Sharp, structured meeting and voice assistant—great at summarizing discussions and extracting decisions and action items.)*
@@ -57,7 +57,8 @@ By default, raw audio transcripts live strictly in RAM and disappear right after
 
 1. Open **Settings → Voice**:
    - Turn **Read replies aloud** to **On**.
-   - Pick **System default** or any installed macOS voice (`/usr/bin/say`).
+   - Choose **System voice** (`System default` or any installed macOS voice) or **Kokoro AI (Local Neural)** (click **Install Kokoro** once for ~135 MB to unlock **53 offline neural voices across 9 languages** with a language filter).
+   - Click **▶ Test voice** to preview your selected voice right inside Settings.
    - Adjust **Speed** from **`-2` (Very slow)** to **`+2` (Very fast)** (`0` = Normal).
    - Click **Save**.
 2. Open **Settings → Input** → pick **A microphone** (to talk to Nova) or **Sound playing on this Mac** (to hear a call/video) → click **Save**.

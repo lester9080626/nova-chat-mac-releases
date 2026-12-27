@@ -13,27 +13,43 @@ Available in **Conversation**, **Study & Screen**, **The Sparring Ring**, **Brai
 ### How to Turn Screen Vision On or Off
 1. Click the **👁 Eye button** next to the message box (or beside the microphone while listening).
 2. Press **`⌃⌥V`** (`Control + Option + V`) from any app.
-3. Click the Nova menu bar icon → **See Screen ▸** and choose:
-   - **Off** — No screen capture.
-   - **Live (See on Ask & Speech)** *(On-Ask)* — Looks at your screen whenever you send a message or speak a question.
-   - **Live Watch (Proactive Commentary)** — Same as Live, **plus** Nova watches for meaningful screen changes and offers helpful commentary automatically.
+3. Click the Nova menu bar icon → **See Screen ▸** to choose your mode, capture area, or quick actions:
+   - **Mode:** **Off**, **Live (See on Ask & Speech)** *(On-Ask)*, or **Live Watch (Proactive Commentary)** (watches for meaningful screen changes and offers helpful commentary automatically, respecting your cooldown and rate limits).
+   - **Capture area:** **Capture Full Screen**, **Capture Active Window Only**, or **Capture Selected Region**.
+   - **Quick actions:** **Snip Screen Region...** and **Pin Current Screen** *(flips to **Unpin Screen** when active)*.
 
 *(First-time local download: With Nova's local Gemma 4 model, turning on Vision automatically downloads the matching ~945 MB `mmproj` file once to `~/Library/Application Support/NovaChat/models`.)*
+
+### Region Snipping, Pinned Screens, Image Paste & `/see`
+
+- **Snip Screen Region (`See Screen ▸ Snip Screen Region...`):** Opens a translucent crosshair overlay over your active display (excluded from screen sharing). Drag a rectangle over any chart, formula, code block, or slide—press **`Esc`** or **right-click** to cancel. Nova immediately attaches the snipped region to your next message and remembers the rectangle for **Selected region** mode.
+- **Pin Current Screen (`See Screen ▸ Pin Current Screen`):** Captures your current view once and pins it as a **`📌 Screen pinned ×`** chip above the message box so you can switch windows or Spaces and keep asking follow-up questions about that pinned frame until you click **`×`** or **Unpin Screen**.
+- **Paste or Drag-and-Drop Images (Up to 3):** Press **`⌘V`** to paste a screenshot from your clipboard—or drag and drop `.png`, `.jpg`, `.jpeg`, `.webp`, or `.bmp` files straight onto the message box. A removable **`🖼 N image(s) attached ×`** chip appears above the input box. *(Pressing `Return` with images attached and an empty prompt automatically asks Nova to describe and help with the attached image(s).)*
+- **Force Screen Attachment (`/see`):** Start any message with **`/see`** (e.g., `/see check this layout`)—or send **`/see`** alone—to always include a live screen capture even when *"Only attach screen when prompt asks about it"* is checked.
+- **Online API Notice & Text-Only Fallback:** The first time you send a screenshot or image to an Online API, Nova displays a one-time notice. If your active API model doesn't support images, Nova retries automatically using text only and notes it at the top of the reply.
 
 ### Customizing Vision in **Settings → Vision**
 
 | Setting | Default | What It Does |
 |---|---|---|
-| **Capture area** | `Full screen` | Choose **Full screen** or **Active window only — sharper text and more private**. |
-| **Only attach screen when prompt asks about it** | **ON** | Smart filter! Skips attaching screenshots on unrelated chats so replies stay fast, and attaches automatically when your prompt refers to what's on screen. |
+| **Capture area** | `Full screen` | Choose **Full screen**, **Active window only — sharper text and more private**, or **Selected region — capture only the area you snip**. |
+| **Capture method** | `Quiet capture (Recommended)` | Choose **Quiet capture (Recommended)** (uses macOS's built-in screenshot tool so the menu bar does **not** display *"Nova Chat is capturing your screen"*) or **Fast direct capture** (captures directly in memory via CoreGraphics for lower CPU and faster frame grabs, while macOS shows *"Nova Chat is capturing your screen"* in the menu bar). |
+| **Only attach screen when prompt asks about it** | **ON** | Smart filter! Skips attaching screenshots on unrelated chats so replies stay fast, and attaches automatically when your prompt refers to what's on screen (including multilingual visual cues) or starts with **`/see`**. |
 | **Attach before & after frames** | **ON** | Captures both before and after views if your screen changes mid-sentence while typing or speaking. |
 | **Include 1:1 zoomed crop around mouse cursor** | **OFF** | Adds a magnified 1:1 crop right around your pointer—great for tiny numbers, formulas, or code! |
+| **Supplement screenshots with local OS text recognition (OCR)** | **OFF** | Opt-in local OCR powered by Apple's built-in **Vision framework** (`VNRecognizeTextRequest`). Extracts tiny code, numbers, and error text directly on your Mac without uploading extra data. |
 | **Image detail (max edge)** | `1024 px` *(512–1600 px)* | Higher pixels read smaller text; lower pixels reply faster. |
+| **Online API image detail** | `Auto` | *(Shown for Online APIs)* Choose **Auto**, **Low — faster & cheaper**, or **High — sharper text** to balance token cost and text clarity. |
 | **Live Watch cooldown** | `6 s` *(3–30 s)* | Minimum seconds between proactive messages in **Live Watch** mode. |
+| **Custom focus (optional)** | *(Blank, up to 300 chars)* | Tell **Live Watch** what to watch for (e.g., *"Only alert me when a compiler error or new quiz question appears"*). |
+| **Pause Live Watch during fullscreen video or apps** | **ON** | Automatically pauses proactive commentary while watching fullscreen videos or using fullscreen apps. |
+| **Online API min cooldown & hourly cap** | `20 s` *(5–120 s)* / `30/hr` *(5–120/hr)* | *(Shown for Online APIs)* Protects against runaway API costs during proactive **Live Watch** monitoring. |
+| **Privacy guard** | **ON** | Automatically pauses screen capture whenever a sensitive app or private window is active. Customize comma-separated **Excluded apps** (pre-filled with password managers & macOS credential apps like `1Password`, `Bitwarden`, `KeePass`, `KeePassXC`, `LastPass`, `Dashlane`, `ProtonPass`, `NordPass`, `RoboForm`, `Enpass`, `Keychain Access`, `Passwords`, `AuthSessionAgent`) and **Excluded title keywords** (`InPrivate`, `Incognito`, `Private Browsing`, `Private Window`, `.env`, `Password`, `Passkey`, `2FA`, `Authenticator`), with **Reset** buttons. |
+| **Local vision projector (`mmproj`)** | Auto-resolved | Automatically matches the built-in Gemma 4 projector or a compatible local projector for custom GGUF models (preventing crashes from mismatched projectors). Click **Choose mmproj file...** to pick a specific `.gguf` projector manually, or **Reset to auto**. |
 
 ### Privacy Guarantee
-- Captured frames stay **strictly in RAM** and are discarded immediately after the reply—never saved to disk.
-- Nova Chat's own floating windows are excluded from capture automatically.
+- Captured frames and local Apple Vision OCR text are discarded immediately after the reply—they are never saved to chat history.
+- Nova Chat's own floating windows (including the region-snip overlay) are excluded from capture automatically, and **Privacy Guard** pauses capture for password managers and private windows.
 
 ---
 

@@ -86,7 +86,7 @@ After **5 distinct days** or **12 total check-ins**, Energy Map unlocks:
 | Daily / weekly activity summary | **`/analyze today`** / **`/analyze week`** |
 | Open Nova Wrapped (with Brain Weather) | **`/wrapped`** |
 | Start Focus Buddy during Golden Window | **`⌃⌥F`** |
-| Brain Dump shortcut | Configurable in **Settings → Shortcut** *(tip: if saving Flow Radar shortcut/timer edits in v1.9.4, save from All Features or Companion Lounge so they persist)* |
+| Brain Dump shortcut | Configurable in **Settings → Shortcut** *(tip: if saving Flow Radar shortcut/timer edits doesn't stick from Flow Radar, save from All Features or Companion Lounge so they persist)* |
 
 ---
 

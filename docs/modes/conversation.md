@@ -48,8 +48,8 @@
    - As the other person speaks, **Balanced** smart turn-taking merges mid-sentence pauses and sends their full question automatically.
    - Pause listening during casual chatter anytime by tapping **`⌘ Command`** again.
 2. **Let Nova see shared slides or code:**
-   - Click **👁 Eye** or press **`⌃⌥V`** so Nova reads what's on screen alongside what's spoken.
-   - *(Tip: Choose **Active window only** in **Settings → Vision** for sharper text on shared slides.)*
+   - Click **👁 Eye** or press **`⌃⌥V`** so Nova reads what's on screen alongside what's spoken. Start a typed prompt with **`/see`** to force attaching the screen, or use **See Screen ▸ Snip Screen Region...** / **Pin Current Screen** to lock onto a specific slide or prompt.
+   - *(Tip: Choose **Active window only** in **Settings → Vision** for sharper text on shared slides, keep **Quiet capture (Recommended)** selected so *"Nova Chat is capturing your screen"* stays out of your menu bar, and rely on **Privacy Guard** to pause capture for password managers or private windows.)*
 3. **Click right through Nova:** Tap **`⌥ Option`** to enable **Click-Through** so you can mute Zoom, scroll slides, or take notes underneath Nova while reading talking points.
 4. **Check an earlier answer:** Press **`⇧↑`** / **`⇧↓`** to browse previous replies without touching your mouse.
 5. **Hide temporarily without stopping listening:** Tap **`⌃ Control`** to slide Nova cleanly off your screen edge; tap **`⌃ Control`** again to bring it back.

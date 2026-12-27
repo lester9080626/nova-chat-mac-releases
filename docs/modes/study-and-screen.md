@@ -30,10 +30,13 @@
    - *"Walk me through step 2 of the proof on my screen without revealing the final answer yet."*
    - *"Explain this chart simply and point out the main trend."*
    - *"What's causing this Swift/Python error on screen?"*
-5. **Tips for sharp reading:**
-   - Check **Include 1:1 zoomed crop around mouse cursor** in **Settings → Vision** and hover over tiny formulas or cells before pressing `Return`!
-   - Pick **Active window only** in **Settings → Vision** to focus sharply on your study app and keep other windows private.
-   - Switch to **Live Watch (Proactive Commentary)** from Menu bar → **See Screen ▸** for automatic study hints as you move through slides.
+5. **Tips for sharp reading, snipping & pinning:**
+   - **Snip a specific region:** Click Menu bar → **See Screen ▸ Snip Screen Region...** and drag around just the diagram, equation, or slide area you want Nova to inspect.
+   - **Pin a slide while switching apps:** Click Menu bar → **See Screen ▸ Pin Current Screen** so Nova keeps referencing that frame (`📌 Screen pinned ×`) even while you take notes elsewhere.
+   - **Paste or drop images directly:** Press **`⌘V`** or drag up to **3 images** onto the message box to ask about screenshots or handwritten notes.
+   - **Force screen capture anytime:** Start your message with **`/see`** to always attach your screen.
+   - **Tiny formulas or code:** Open **Settings → Vision** to enable **Include 1:1 zoomed crop around mouse cursor** or **Supplement screenshots with local OS text recognition (OCR)** (Apple Vision), pick **Active window only** / **Selected region**, or keep **Quiet capture (Recommended)** on so the menu bar stays clean.
+   - **Proactive study hints:** Switch to **Live Watch (Proactive Commentary)** from Menu bar → **See Screen ▸**, optionally add a **Custom focus** goal in **Settings → Vision**, and enjoy automatic pausing during fullscreen videos.
 
 ---
 
@@ -72,6 +75,8 @@ Nova includes a full **SM-2 Spaced Repetition** flashcard trainer right inside S
 | Action | Mac Shortcut / Command |
 |---|---|
 | Toggle Live Screen Vision (Eye) | **`⌃⌥V`** |
+| Always Attach Screen for One Message | Start with **`/see`** |
+| Paste Screenshot / Image Into Chat | **`⌘V`** *(up to 3 images)* |
 | Explain Highlighted Text (Quick Ask) | **`⌃⌥Q`** |
 | Turn Latest Reply Into Flashcards | Type **`/quiz`** |
 | Click-Through / Slide Hide | **`⌥ Option`** / **`⌃ Control`** *(tap alone)* |
