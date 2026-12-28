@@ -4,6 +4,12 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [2.0.0] — Unified Cross-Platform UI/UX & Release Parity
+
+### Changed
+
+- **Unified 2.0.0 cross-platform release.** Aligns macOS with the `2.0.0` release line alongside the Windows UI/UX redesign that brings Windows into visual and interaction parity with the macOS app across the chat composer, reply format switch, stacked reply arrows, code-block copy chips, Settings, Mode Picker, Chats, and Setup windows.
+
 ## [1.9.9] — Smarter Vision, Solve-First Snap & Explain & Chain Model Vision Routing
 
 ### Changed
