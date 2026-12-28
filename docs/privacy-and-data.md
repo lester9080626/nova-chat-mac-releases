@@ -13,7 +13,7 @@ Nova Chat is built **local-first**: by default, your conversations, voice, docum
 | **Voice & Speech (Whisper + Silero VAD)** | Transcribed 100% locally in memory—**audio is never saved to disk**. | Still transcribed 100% locally on your Mac; only the resulting text is sent as your message. |
 | **Live Captions** | Runs locally in memory; **never written to disk**. | If **Translate captions to** is enabled, caption lines are sent to your API for translation (after a one-time warning). |
 | **Meeting Notes** | Audio is transcribed in memory only (max 3 hours) and summarized locally. | Only the summarized transcript chunks go to your API. Full transcripts are **not** saved unless you check **Save full transcript**. |
-| **Live Screen Vision** | Screenshots, **Snap & Explain** captures, snipped/pinned frames, pasted images, and optional local Apple Vision OCR text are discarded right after the reply and never saved to chat history. Nova Chat's own windows are excluded, and **Privacy Guard** pauses capture for password managers and private windows. | Screenshots/images are sent to your vision-capable API only when Vision, **Snap & Explain**, or attachments are active (after a **one-time cloud warning**). **Privacy Guard** still skips sensitive apps and private windows, and Live Watch enforces configurable API cooldown & hourly caps. |
+| **Live Screen Vision** | Screenshots, **Snap & Explain** captures, snipped/pinned frames, pasted images, and optional local Apple Vision OCR text are discarded right after the reply and never saved to chat history. Nova Chat's own windows are excluded, and **Privacy Guard** pauses capture for password managers and private windows. | Screenshots/images are sent to your vision-capable API (or online entry **Chain Model**) only when Vision, **Snap & Explain**, or attachments are active (after a **one-time cloud warning** naming that online host). **Privacy Guard** still skips sensitive apps and private windows, and Live Watch enforces configurable API cooldown & hourly caps. |
 | **Activity Tracking & Ask My Day** | **Off by default.** Requires your explicit consent. Stored only on your Mac (auto-expires after 30 days by default). | Still stored locally; only sent when you explicitly ask about your activity (`/analyze`, `/askday`, or Smart Intent)—after a **one-time cloud warning**. |
 | **Read Replies Aloud** | Uses macOS's built-in offline `/usr/bin/say` voices or optional 100% offline **Kokoro-82M** local neural voices (`sherpa-onnx`). Nothing leaves your Mac. | Still 100% offline on macOS. |
 | **API Keys** | Not used. | Saved inside `usersettings.json` with strict user-only macOS file permissions (`0600`). Nova does **not** touch macOS Keychain, so you never get nagging Keychain popups after updates! |
@@ -63,7 +63,7 @@ All personal files live inside **`~/Library/Application Support/NovaChat/`**:
 
 ### Step 1: Remove the App
 1. Click the Nova Chat menu bar icon → **Quit Nova Chat** (or press **`⌘Q`**).
-2. Drag **Nova Chat** from `/Applications` to the **Bin (Trash)**.
+2. Drag **Nova Chat** from `/Applications` (or `~/Applications` if you chose **Install for me only**) to the **Bin (Trash)**.
 
 ### Step 2: Optional — Delete All Chats, Settings, Models & Reset Permissions
 To wipe all personal data, logs, startup plist, and macOS privacy permissions cleanly, run these commands in **Terminal**:

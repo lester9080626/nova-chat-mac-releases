@@ -1,8 +1,8 @@
 # Nova Chat for macOS — Complete User Guide
 
-> **Version:** v1.9.7 &nbsp;|&nbsp; **Platform:** macOS 14 Sonoma & macOS 15 Sequoia (Apple Silicon) &nbsp;|&nbsp; **Owned by VLT**
+> **Version:** v2.0.0 &nbsp;|&nbsp; **Platform:** macOS 14 Sonoma & macOS 15 Sequoia (Apple Silicon) &nbsp;|&nbsp; **Owned by VLT**
 
-Welcome to the official **Nova Chat** user documentation for Mac! Whether you just dragged Nova Chat into Applications or want to master all **11 App Modes**, this guide explains every feature in warm, plain, everyday language—no technical background required.
+Welcome to the official **Nova Chat** user documentation for Mac! Whether you just ran the 5-step macOS installer or want to master all **11 App Modes**, this guide explains every feature in warm, plain, everyday language—no technical background required.
 
 ---
 
@@ -52,7 +52,7 @@ flowchart TD
 ### Start Here
 | Guide | What You'll Learn |
 |---|---|
-| **[Getting Started](getting-started.md)** | Mac requirements, downloading & installing `.dmg` (including macOS Gatekeeper *"Open Anyway"*), macOS permissions, First-Time Setup, and your first 5 minutes |
+| **[Getting Started](getting-started.md)** | Mac requirements, 5-step native `.pkg` installer (with opt-in add-ons and macOS Gatekeeper steps), macOS permissions, First-Launch Setup handoff, and your first 5 minutes |
 | **[Everyday Basics](everyday-basics.md)** | Chat window anatomy, Menu Bar icon, Click-Through (`⌥`), Slide Hide/Show (`⌃`), Screen-Share Hiding, managing/searching/exporting chats, and Interactive Product Tours |
 | **[Keyboard Shortcuts & Slash Commands](shortcuts-and-commands.md)** | Printable quick-reference cheat sheet of every Mac global shortcut (`⌃ ⌥ ⇧ ⌘`), in-window key, and `/command` |
 
@@ -76,9 +76,9 @@ Start with the **[App Modes Overview & Comparison Matrix](modes/README.md)**, or
 ### Cross-Mode Feature Deep Dives
 | Guide | What You'll Learn |
 |---|---|
-| **[AI Models & Model Chaining](features/ai-models-and-chaining.md)** | Using the local AI on your Mac, connecting OpenAI / Claude / Gemini / OpenRouter / Groq, using Ollama or LM Studio, and chaining up to 7 models in **Settings → Chain** |
+| **[AI Models & Model Chaining](features/ai-models-and-chaining.md)** | Using the local AI on your Mac, connecting OpenAI / Claude / Gemini / OpenRouter / Groq, using Ollama or LM Studio, and chaining up to 7 models in **Settings → Chain** (including automatic Chain Model vision routing) |
 | **[Speech, Captions & Read Aloud](features/speech-and-audio.md)** | Typing vs. Speech vs. Speech Only, listening to Mac audio (macOS 14.2+) vs. microphone, Whisper models + Metal GPU, Custom Words, Smart Turn-Taking, Live Captions, and Read Replies Aloud (macOS voices & optional offline Kokoro AI neural voices) |
-| **[Live Screen Vision & Reference Files](features/screen-vision-and-files.md)** | One-press **Snap & Explain** (`⌃⌥E`), On-Ask vs. Live Watch, Quiet vs. Fast direct capture, region snipping, pinned frames, image attachments, Apple Vision OCR, Privacy Guard, custom `mmproj`, Screen Recording permission, adding PDFs/Office docs/notes, Source Budget, and per-model file access |
+| **[Live Screen Vision & Reference Files](features/screen-vision-and-files.md)** | Solve-first **Snap & Explain** (`⌃⌥E`), direct vision prompts, Chain Model vision routing, On-Ask vs. Live Watch, Quiet vs. Fast direct capture, region snipping, pinned frames, image attachments, Apple Vision OCR, Privacy Guard, custom `mmproj`, Screen Recording permission, adding PDFs/Office docs/notes, Source Budget, and per-model file access |
 
 ### Reference & Support
 | Guide | What You'll Learn |

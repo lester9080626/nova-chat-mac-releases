@@ -10,7 +10,7 @@
 
 | Tool | Behavior in Study & Screen |
 |---|---|
-| **Live Screen Vision (`⌃⌥V`) & Snap & Explain (`⌃⌥E`)** | **Automatic (Managed)** — Ready immediately! Defaults to **Live (On-Ask)** even if Vision was Off in other modes, and **`⌃⌥E`** captures your screen for an instant step-by-step explanation. *(Requires **Screen Recording** permission.)* |
+| **Live Screen Vision (`⌃⌥V`) & Snap & Explain (`⌃⌥E`)** | **Automatic (Managed)** — Ready immediately! Defaults to **Live (On-Ask)** even if Vision was Off in other modes, and **`⌃⌥E`** treats your screenshot as the prompt to solve or explain problems, exercises, and errors step by step. *(Requires **Screen Recording** permission.)* |
 | **Reference Files (`Settings → Files`)** | **Available** — Attach course PDFs, Keynote/PowerPoint `.pptx` slides, Word docs, spreadsheets, and Markdown notes. |
 | **Quiz Me Flashcards (`/quiz`)** | **Available** — Generate flashcards from any Nova reply or uploaded document, and review them with **SM-2 spaced repetition**. |
 | **Quick Ask (`⌃⌥Q`)** | **Available** — Highlight any unfamiliar term in Safari, Preview, or Books for an instant plain-English explanation. *(Requires **Accessibility** permission.)* |
@@ -31,7 +31,7 @@
    - *"Explain this chart simply and point out the main trend."*
    - *"What's causing this Swift/Python error on screen?"*
 5. **Tips for sharp reading, snipping & pinning:**
-   - **One-press Snap & Explain (`⌃⌥E`):** Press **`⌃⌥E`** (`Control + Option + E`) from any app (or click Menu bar → **See Screen ▸ Snap & Explain**) to capture your screen—or drag to snip if configured in **Settings → Vision**—and immediately get a step-by-step explanation without clearing anything you've started typing.
+   - **One-press Snap & Explain (`⌃⌥E`):** Press **`⌃⌥E`** (`Control + Option + E`) from any app (or click Menu bar → **See Screen ▸ Snap & Explain**) to capture your screen—or drag to snip if configured in **Settings → Vision**—and immediately solve or answer any visible question, problem, exercise, or error step by step without clearing anything you've started typing.
    - **Snip a specific region:** Click Menu bar → **See Screen ▸ Snip Screen Region...** and drag around just the diagram, equation, or slide area you want Nova to inspect.
    - **Pin a slide while switching apps:** Click Menu bar → **See Screen ▸ Pin Current Screen** so Nova keeps referencing that frame (`📌 Screen pinned ×`) even while you take notes elsewhere.
    - **Paste or drop images directly:** Press **`⌘V`** or drag up to **3 images** onto the message box to ask about screenshots or handwritten notes.

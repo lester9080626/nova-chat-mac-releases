@@ -74,6 +74,13 @@ flowchart LR
 5. Check or uncheck **Read uploaded files** depending on whether this step should see your reference documents.
 6. Click **Done**, then **Save** at the bottom of Settings. Use **Edit…** or **Remove** anytime.
 
+### How Screen Vision Works With Model Chaining
+When you have one or more chained models configured in **Settings → Chain**, Nova automatically routes visual inputs smartly:
+- **Entry-stage vision routing:** Screenshots and images from **Live (On-Ask)**, `/see`, pasted/dropped images, pinned screens, region snips, and **Snap & Explain** are sent directly to the **first (furthest upstream) chain model** (the last model you added). That model extracts visual findings and passes them cleanly down the chain to your **Base model** without uploading duplicate images at every step.
+- **Automatic fallback:** If the entry chain model does not support images, Nova retries that stage as text-only and automatically falls back to sending the screenshot to your Base model.
+- **No unnecessary local `mmproj` download:** If your Base model runs locally on your Mac behind an online or external vision-capable entry chain model, you don't need to download the ~945 MB local `mmproj` projector just for On-Ask Vision or Snap & Explain. *(If you later remove your chain models while **See Screen** is on, Nova reloads local vision automatically.)*
+- **Live Watch stays fast:** Proactive **Live Watch** checks always go directly to your Base model, and setups without chain models send all screenshots directly to your Base model as before.
+
 > **Keep in mind:** Each chained model adds the time of one extra reply before your Base model starts streaming. Activity commands (`/analyze`) bypass the chain and go directly to the Base model.
 
 ---

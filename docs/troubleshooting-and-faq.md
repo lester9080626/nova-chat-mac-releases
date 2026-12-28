@@ -6,11 +6,11 @@ Running into a macOS permission prompt or a quick snag? Find your symptom below 
 
 ## Installation, Gatekeeper & Updates
 
-### macOS says *"Nova Chat" Not Opened* (Gatekeeper)
-Expected the first time you open each new unnotarized version:
-1. Click **Done** on the alert.
-2. Open **System Settings → Privacy & Security**, scroll down to **Security**, click **Open Anyway** next to **Nova Chat**, and authenticate.
-3. Or run in **Terminal**:
+### macOS says *"Nova Chat" Not Opened* or blocks the `.pkg` installer (Gatekeeper)
+Expected the first time you open each new unnotarized `.pkg` installer or version:
+1. **For the `.pkg` installer:** Right-click (or Control-click) the `.pkg` file in Finder and choose **Open** → **Open** (or double-click it once, click **Done**, then open **System Settings → Privacy & Security → Open Anyway**).
+2. **If macOS flags `Nova Chat.app` on first launch:** Click **Done** on the alert, open **System Settings → Privacy & Security**, scroll down to **Security**, click **Open Anyway** next to **Nova Chat**, and authenticate.
+3. Or, for a legacy `.dmg` install in `/Applications`, run in **Terminal**:
    ```sh
    xattr -dr com.apple.quarantine "/Applications/Nova Chat.app"
    ```
@@ -30,7 +30,7 @@ Then reopen Nova Chat from `/Applications` and allow the prompts afresh.
 2. Select **Nova Chat**, remove it with the **`−`** button, then add `/Applications/Nova Chat.app` back with the **`+`** button.
 
 ### Run at Startup says *"Move Nova Chat to Applications"* or *"Requires approval"*
-- Make sure you dragged `Nova Chat.app` out of the `.dmg` into **`/Applications`** and launched it from there.
+- Make sure Nova Chat is installed in **`/Applications`** or **`~/Applications`** (via the `.pkg` installer, or dragged out of a legacy `.dmg`) and launched from there.
 - If macOS requests approval, open **Settings → System** and click **Open Login Items settings** to toggle **Nova Chat** on.
 
 ---
@@ -56,7 +56,8 @@ Quick Ask needs **Accessibility** permission to copy your highlighted text safel
 ## Local AI & Online APIs
 
 ### The status says *"Local model offline"* or *"Setup isn't finished yet"*
-1. Open **Settings → AI model** to verify `llama.cpp` and your `.gguf` model are installed (click **Install** or **Resume** if needed).
+If you completed a **minimal install** (leaving optional AI add-ons unchecked in the 5-step `.pkg` installer), Nova intentionally opens straight into chat without nagging you with a 5 GB download popup on every launch. Whenever you're ready:
+1. Open **Settings → AI model** to install `llama.cpp` and your `.gguf` model (click **Install** or **Resume** if needed).
 2. Check **`~/Library/Logs/NovaChat/llama-server.log`** (or open it in Console.app) to see the exact startup message—common causes include port `8080` already in use by another app or an interrupted `.gguf` download.
 3. Want to skip local models altogether? Select **Online API** in **Settings → AI model** and plug in an OpenAI, Anthropic, Gemini, OpenRouter, or Groq API key.
 
@@ -78,7 +79,7 @@ Both features require macOS **Screen Recording** permission:
 Open **Settings → Vision** → **Capture method** and choose **Quiet capture (Recommended)**, then click **Save**. Quiet capture uses macOS's built-in screenshot tool so the menu bar stays clean. (Only **Fast direct capture** triggers macOS's persistent menu bar capture indicator.)
 
 ### Snap & Explain says to turn on See Screen first (local model)
-When you run Nova's local AI model and **See Screen** hasn't been turned on yet in the current session, the local `llama-server` starts without the vision projector (`mmproj`) loaded. Click the **👁 Eye** button (or press **`⌃⌥V`**) once to download/enable local vision support—after that, **Snap & Explain (`⌃⌥E`)** works even if you switch See Screen back off. *(If you use a vision-capable Online API, Snap & Explain works immediately once Screen Recording permission is granted.)*
+When your local AI model handles screenshots directly and **See Screen** hasn't been turned on yet in the current session, the local `llama-server` starts without the vision projector (`mmproj`) loaded. Click the **👁 Eye** button (or press **`⌃⌥V`**) once to download/enable local vision support—after that, **Snap & Explain (`⌃⌥E`)** works even if you switch See Screen back off. *(If you use a vision-capable Online API—or route screenshots through an online/external vision **Chain Model**—Snap & Explain works immediately once Screen Recording permission is granted, without needing a local `mmproj`.)*
 
 ### Screen Vision says *"Paused for privacy"*
 Nova's **Privacy Guard** is ON by default and automatically pauses screen capture whenever a password manager or credential app (`1Password`, `Bitwarden`, `KeePassXC`, `Keychain Access`, `Passwords`, etc.) or private browsing/sensitive window (`Incognito`, `Private Window`, `.env`, `Password`, `2FA`) is active. Switch away to resume, or customize the lists in **Settings → Vision → Privacy guard**.

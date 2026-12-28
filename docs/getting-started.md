@@ -1,6 +1,6 @@
 # Getting Started on macOS
 
-This guide takes you from downloading the `.dmg` disk image to having your first conversation on your Mac—usually in under 5 minutes.
+This guide takes you from downloading the native macOS installer (`.pkg`) to having your first conversation on your Mac—usually in under 5 minutes.
 
 ---
 
@@ -17,23 +17,27 @@ This guide takes you from downloading the `.dmg` disk image to having your first
 
 ## 2. Download & Install Nova Chat
 
-1. Download **`NovaChat-1.9.7-arm64.dmg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
-2. Double-click the `.dmg` file to mount it.
-3. Drag **Nova Chat** onto the **Applications** folder shortcut inside the window. *(Always run Nova Chat from `/Applications`—not directly from the `.dmg`—so permissions and Run at Startup work cleanly!)*
-4. Open **Nova Chat** from your **Applications** folder.
+1. Download **`NovaChat-2.0.0-arm64.pkg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
+2. Open the `.pkg` installer to walk through the 5-step setup:
+   - **Welcome:** Overview of Nova Chat and what the installer sets up.
+   - **License:** Plain-language End-User License Agreement & Privacy Summary (**Agree** to continue).
+   - **Install Scope:** Choose **Install for me only** (`~/Applications/Nova Chat.app`, no password needed) or **Install for all users of this computer** (`/Applications/Nova Chat.app`, prompts for admin password).
+   - **Optional Add-Ons (Customize):** All optional AI and voice add-ons are **unchecked by default** so the installer stays fast. Check any add-ons you want queued for first launch:
+     - **Local AI Engine (`llama.cpp`)** (~35 MB)
+     - **Default Local AI Model (`Gemma 4 E4B`)** (~5 GB; automatically selects Local AI Engine)
+     - **Kokoro-82M Neural Voice Pack** (~135 MB)
+     - **Whisper Speech-to-Text Model (`Large + Silero VAD`)** (~575 MB)
+     - **Launch Nova Chat when I sign in** (checked by default on fresh installs; upgrades preserve your existing choice)
+   - **Install & Summary:** Installs `Nova Chat.app` (and gracefully closes any running copy when upgrading while keeping your chats, settings, and models safe).
+3. Open **Nova Chat** from your **Applications** folder (or Spotlight).
    - **No Dock icon:** Look at the top-right **menu bar** of your Mac (near the clock and Wi-Fi icon) for the Nova Chat icon.
 
-### First-Time macOS Gatekeeper Message (*"Nova Chat" Not Opened*)
-Because public builds aren't notarized by Apple yet, macOS shows a standard security prompt the first time you open each new version:
-1. Click **Done** (or **OK**) on the alert.
-2. Open **System Settings → Privacy & Security**.
-3. Scroll down to the **Security** section and click **Open Anyway** next to the message about **Nova Chat**.
-4. Confirm with your Mac password or Touch ID.
+### First-Time macOS Gatekeeper Message (Unsigned Open-Source Build)
+Because independent builds aren't notarized by Apple yet, macOS may block opening an unsigned `.pkg` on double-click:
+1. **Right-click (or Control-click)** the downloaded `.pkg` file in Finder and choose **Open** → **Open** (or double-click it once, click **Done**, then open **System Settings → Privacy & Security → Open Anyway**).
+2. Confirm with your Mac password or Touch ID to launch the macOS Installer.
 
-*(Optional Terminal shortcut that does the exact same thing:)*
-```sh
-xattr -dr com.apple.quarantine "/Applications/Nova Chat.app"
-```
+*(Using a legacy `.dmg` release? Double-click the `.dmg`, drag **Nova Chat** onto **Applications**, and allow it in **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine "/Applications/Nova Chat.app"` only on official downloads from `lester9080626/nova-chat-mac-releases`.)*
 
 ---
 
@@ -52,9 +56,12 @@ On a fresh install, **Nova Chat — Choose a Mode** lets you pick the workspace 
 
 ---
 
-## 4. First-Time AI Setup ("Welcome to Nova Chat")
+## 4. First-Launch Add-Ons & AI Setup
 
-The first time the chat window opens, Nova checks for your local AI engine and model. If either is missing, the **Welcome to Nova Chat** window offers three easy choices:
+- **Minimal install (all optional add-ons unchecked):** Nova Chat opens **directly into the chat window** without interrupting you with a 5 GB download prompt. You can connect an online AI provider or install Local AI, Kokoro voices, or Whisper speech anytime in **Settings**.
+- **Optional add-ons selected during install:** Nova Chat opens a compact download window on first launch to fetch only the add-ons you checked (`llama.cpp`, Gemma 4 E4B, Kokoro-82M, or Whisper + Silero VAD) with full pause/resume support.
+
+If you later open **Settings → AI model** (or trigger Local AI setup manually), the **Welcome to Nova Chat** window offers three easy choices:
 
 ### Option 1: Install the Private On-Device AI *(Default & Recommended for Offline Privacy)*
 Nova Chat installs two items automatically:
