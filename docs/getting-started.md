@@ -17,7 +17,7 @@ This guide takes you from downloading the native macOS installer (`.pkg`) to hav
 
 ## 2. Download & Install Nova Chat
 
-1. Download **`NovaChat-2.0.0-arm64.pkg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
+1. Download **`NovaChat-2.0.1-arm64.pkg`** (or the latest release) from the [Nova Chat for macOS Releases page](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest).
 2. Open the `.pkg` installer to walk through the 5-step setup:
    - **Welcome:** Overview of Nova Chat and what the installer sets up.
    - **License:** Plain-language End-User License Agreement & Privacy Summary (**Agree** to continue).

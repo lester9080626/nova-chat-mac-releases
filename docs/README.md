@@ -1,6 +1,6 @@
 # Nova Chat for macOS — Complete User Guide
 
-> **Version:** v2.0.0 &nbsp;|&nbsp; **Platform:** macOS 14 Sonoma & macOS 15 Sequoia (Apple Silicon) &nbsp;|&nbsp; **Owned by VLT**
+> **Version:** v2.0.1 &nbsp;|&nbsp; **Platform:** macOS 14 Sonoma & macOS 15 Sequoia (Apple Silicon) &nbsp;|&nbsp; **Owned by VLT**
 
 Welcome to the official **Nova Chat** user documentation for Mac! Whether you just ran the 5-step macOS installer or want to master all **11 App Modes**, this guide explains every feature in warm, plain, everyday language—no technical background required.
 

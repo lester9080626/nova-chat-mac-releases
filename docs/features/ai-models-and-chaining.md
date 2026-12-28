@@ -63,8 +63,8 @@ flowchart LR
 - The **first model added** passes its reply to your **Base model**, which writes the final reply displayed and saved in your chat.
 
 ### Choosing a **Chain flow**
-- **Message + Previous Prompt** *(Recommended)*: Every model sees both your original message and the previous model's reply.
-- **Previous Prompt only**: Only the first model in the pipeline sees your original message; subsequent models only see the output passed to them.
+- **Message + previous reply — every model sees your message and screenshots** *(Recommended)*: Every chain model and your Base model receive your original message, the previous model's reply, and any attached screenshots (including **Snap & Explain**), with smart handoff guidance when multiple stages inspect the same screen.
+- **Previous reply only — only the first model sees your message and screenshots**: Only the first (furthest upstream) model in the pipeline sees your original message and screenshots; downstream chain models and your Base model work strictly from the previous reply.
 
 ### Step-by-Step: Adding a Chained Model
 1. Open **Settings → Chain**.
@@ -75,10 +75,10 @@ flowchart LR
 6. Click **Done**, then **Save** at the bottom of Settings. Use **Edit…** or **Remove** anytime.
 
 ### How Screen Vision Works With Model Chaining
-When you have one or more chained models configured in **Settings → Chain**, Nova automatically routes visual inputs smartly:
-- **Entry-stage vision routing:** Screenshots and images from **Live (On-Ask)**, `/see`, pasted/dropped images, pinned screens, region snips, and **Snap & Explain** are sent directly to the **first (furthest upstream) chain model** (the last model you added). That model extracts visual findings and passes them cleanly down the chain to your **Base model** without uploading duplicate images at every step.
-- **Automatic fallback:** If the entry chain model does not support images, Nova retries that stage as text-only and automatically falls back to sending the screenshot to your Base model.
-- **No unnecessary local `mmproj` download:** If your Base model runs locally on your Mac behind an online or external vision-capable entry chain model, you don't need to download the ~945 MB local `mmproj` projector just for On-Ask Vision or Snap & Explain. *(If you later remove your chain models while **See Screen** is on, Nova reloads local vision automatically.)*
+When you have one or more chained models configured in **Settings → Chain**, screenshots and images from **Live (On-Ask)**, `/see`, pasted/dropped images, pinned screens, region snips, and **Snap & Explain** follow your **Chain flow** setting consistently:
+- **`Message + previous reply`:** Every chain model and your Base model receive your message, the prior model's reply, and any attached screenshots, with updated handoff guidance when multiple stages inspect the same screen.
+- **`Previous reply only`:** Only the **first (furthest upstream) chain model** (the last model you added) receives your message and screenshots, passing its visual findings down to downstream models and your Base model without duplicating image uploads.
+- **Mixed online/local chains & clean fallbacks:** Online API cloud warnings and local `mmproj` vision checks cover every stage that actually receives screenshots—so mixed online+local chains aren't blocked when only non-vision stages lack a local projector. If a stage doesn't support images, Nova retries it cleanly as text-only (falling back to the Base model when needed, without false warnings if an earlier chain model already inspected the screen). *(If you remove chain models while **See Screen** is on, Nova reloads local vision automatically.)*
 - **Live Watch stays fast:** Proactive **Live Watch** checks always go directly to your Base model, and setups without chain models send all screenshots directly to your Base model as before.
 
 > **Keep in mind:** Each chained model adds the time of one extra reply before your Base model starts streaming. Activity commands (`/analyze`) bypass the chain and go directly to the Base model.
