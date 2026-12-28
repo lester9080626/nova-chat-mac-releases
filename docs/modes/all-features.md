@@ -29,7 +29,7 @@ While the other 10 modes curate your menu bar and Settings to fit one specific w
 4. **Tune your Core tools:**
    - **Settings → Vision:** Set Live Screen Vision (`Off`, `On-Ask`, or `Live Watch`), configure solve-first **Snap & Explain (`⌃⌥E`)** capture behavior and default prompt, choose Capture area & Capture method (**Quiet capture** vs. **Fast direct capture**), enable Apple Vision OCR or **Privacy Guard**, or toggle anytime with **`⌃⌥V`**.
    - **Settings → Voice:** Pick a macOS **System voice** or install optional offline **Kokoro AI (Local Neural)** voices (53 voices across 9 languages), preview with **▶ Test voice**, and set speed for Read Replies Aloud (`⌃⌥S` to stop).
-   - **Settings → Files & Chain:** Upload reference files, set **Source budget** (`12,000–48,000 chars`), configure per-model file access, and optionally chain up to **6 extra models** in **Settings → Chain** (including automatic entry-stage Chain Model vision routing).
+   - **Settings → Files & Chain:** Upload reference files, set **Source budget** (`12,000–48,000 chars`), configure per-model file access, and optionally chain up to **6 extra models** in **Settings → Chain** (including **Chain flow** vision routing: **Message + previous reply** or **Previous reply only**).
    - **Settings → Activity & Focus:** Opt into local Activity Tracking, tune Focus Buddy nudges, and set your Morning Brief time.
 5. Click **Save**—everything persists automatically across restarts!
 
