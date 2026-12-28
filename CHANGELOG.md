@@ -4,6 +4,13 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [2.0.1] — Chain Vision & Snap & Explain Routing Parity
+
+### Changed
+
+- **Chain flow routing for screenshots and Snap & Explain.** In **Message + previous reply** mode, every chain model and the base model now receive your message and any attached screenshots (**See Screen**, pasted/dropped images, pinned frames, region snips, and **Snap & Explain**). In **Previous reply only** mode, only the first chain model receives your message and screenshots while downstream models and the base model receive strictly the previous reply.
+- **Mixed online/local chain vision checks & clean retries.** Updated Online API cloud warnings and local `mmproj` readiness checks across all vision-receiving stages, allowed mixed online+local chains to capture screenshots cleanly, kept text-only retries accurate on both chain and base models, and updated **Settings → Chain** radio labels to match Windows.
+
 ## [2.0.0] — Unified Cross-Platform UI/UX & Release Parity
 
 ### Changed
