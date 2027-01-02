@@ -4,6 +4,13 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [2.0.2] — Dedicated Local Port & Product Tour Layout Polish
+
+### Changed
+
+- **Dedicated default local server port (8881).** Nova Chat now defaults to http://127.0.0.1:8881/v1 (with --port 8881 for managed llama-server launches) so standard installs avoid port conflicts when running alongside other local services, and trims whitespace-only NOVACHAT_HOME overrides cleanly.
+- **Wrapped long Product Tour shortcut badges.** Product tour coachmarks now wrap long two-shortcut pills cleanly within the card width on both macOS and Windows.
+
 ## [2.0.1] — Chain Vision & Snap & Explain Routing Parity
 
 ### Changed
